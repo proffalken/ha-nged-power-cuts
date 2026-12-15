@@ -23,7 +23,19 @@ No account or API key is needed.
 
 ## Installation
 
-### HACS
+### Marketplace (Home Assistant 2026.11 and newer)
+
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=proffalken&repository=ha-nged-power-cuts&category=integration)
+
+1. Select the button above. Home Assistant offers to add this repository to
+   the Marketplace as a custom repository. Accept.
+2. Download **NGED Power Cuts** and restart Home Assistant.
+
+This is an integration, not an app. Add it in **Settings → Marketplace**, not
+in **Settings → Apps**: the Apps page only takes app repositories and will say
+this one is not valid.
+
+### HACS (Home Assistant 2026.10)
 
 1. In HACS, open the menu, choose **Custom repositories**, and add
    `https://github.com/proffalken/ha-nged-power-cuts` as an **Integration**.
